@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+html {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  background-color: #333;
+  color: #fff;
+  font-family: "Balthazar", serif;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0 2rem;
+  max-width: auto;
+  margin: 0 auto;
+  height: 5rem;
+
+  background-color: black;
+  width: 100%;
+}
+
+header #navbar .nav-brand {
+  text-decoration: none;
+  font-size: 3rem;
+  font-weight: 600;
+
+  color: brown;
+}
+
+/* Section Search */
+
+main {
+  margin-top: 6rem;
+  flex: 1;
+}
+
+main #search {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 75rem;
+  padding: 0 auto;
+  margin: 0 auto;
+}
+
+main #search .cep-search {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+main #search .cep-search .cep-search-title {
+  margin-bottom: 0.5rem;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+
+  font-weight: 500;
+  line-height: 1.5rem;
+  width: 100%;
+  padding: 5rem;
+  font-size: 5rem;
+  border: none;
+  border-radius: 0.25rem;
+}
+main #search .cep-search-title:hover {
+  color: brown;
+}
+
+main #search .cep-search .cep-search-input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 5rem;
+  border: none;
+  border-radius: 0.25rem;
+  text-align: center;
+
+  color: beige;
+}
+
+main #search .cep-search .cep-search-button {
+  margin-top: 1rem;
+  width: auto;
+  padding: 0.25rem 1rem;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 0.25rem;
+
+  background-color: brown;
+  color: beige;
+}
+main #search .cep-search .cep-search-button:hover {
+  background-color: black;
+  color: brown;
+}
+
+@media (max-width: 625px) {
+  main #search .cep-search .cep-search-title {
+    font-size: 3rem;
+    padding: 2rem;
+  }
+
+  main #search .cep-search .cep-search-input {
+    font-size: 3rem;
+  }
+}
+
+/* Section Result */
+
+main #result {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 75rem;
+  padding: 2rem;
+  margin: 0 auto;
+}
+
+main #result .cep-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+main #result .cep-result .cep-result-title {
+  margin-bottom: 0.5rem;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  background-color: #222;
+
+  font-weight: 500;
+  line-height: 1.5rem;
+  width: 100%;
+  padding: 3rem;
+  font-size: 5rem;
+  border: none;
+  border-radius: 0.25rem;
+}
+
+main #result .cep-result .cep-result-content {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 0.25rem;
+  text-align: start;
+}
+
+main #result .cep-result .cep-result-content .result-name {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+main #result .cep-result .cep-result-content .result-value {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+main #result .cep-result .cep-result-content .cep,
+main #result .cep-result .cep-result-content .bairro,
+main #result .cep-result .cep-result-content .estado {
+  margin-bottom: 0.5rem;
+  background-color: #222;
+}
+main #result .cep-result .cep-result-content .logradouro,
+main #result .cep-result .cep-result-content .cidade {
+  margin-bottom: 0.5rem;
+  background-color: #333;
+}
+
+footer {
+  margin-top: auto;
+  background-color: black;
+}
+
+footer p {
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.5rem;
+}

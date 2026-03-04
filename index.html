@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Balthazar&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>BUSCA-CEP</title>
+  </head>
+  <body>
+    <header>
+      <nav id="navbar">
+        <a class="nav-brand">BUSCA-CEP</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seção de busca -->
+      <section id="search">
+        <div class="cep-search">
+          <h1 class="cep-search-title">Digite o CEP:</h1>
+          <input
+            type="text"
+            id="cep-input"
+            class="cep-search-input"
+            placeholder="*somente números*"
+            maxlength="8"
+          />
+          <button
+            class="cep-search-button"
+            onclick="CEP(document.getElementById('cep-input').value)"
+          >
+            Buscar
+          </button>
+        </div>
+      </section>
+
+      <!-- Resultado da busca -->
+      <section id="result">
+        <div class="cep-result">
+          <h1 class="cep-result-title">Resultado</h1>
+          <div class="cep-result-content">
+            <div class="result-name">
+              <p class="cep"><strong>CEP:</strong></p>
+              <p class="logradouro">
+                <strong>Logradouro:</strong>
+              </p>
+              <p class="bairro">
+                <strong>Bairro:</strong>
+              </p>
+              <p class="cidade">
+                <strong>Cidade:</strong>
+              </p>
+              <p class="estado">
+                <strong>Estado:</strong>
+              </p>
+            </div>
+
+            <div class="result-value">
+              <span id="cep" class="cep"></span>
+              <span id="logradouro" class="logradouro"></span>
+              <span id="bairro" class="bairro"></span>
+              <span id="cidade" class="cidade"></span>
+              <span id="estado" class="estado"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desenvolvido por MrZonyn</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
